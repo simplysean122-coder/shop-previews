@@ -3,19 +3,19 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Nail One · concept preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fdf9fa;--ink:#2a1520;--soft:#6e5f61;--red:#7a2e57;--soft2:#f9eef3;--acc:#d9a3b8;--line:#e8dcd8;--card:#fff}
+:root{--bg:#f6f8fb;--ink:#141d29;--soft:#4b5a6c;--red:#2a5d9e;--soft2:#e3ecf7;--acc:#f08a3c;--line:#d4dde8;--card:#fff;--fh:'Marcellus',Georgia,serif;--fs:'Parisienne',cursive;--fb:'Mulish',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:var(--fh);color:var(--red)}
 h2{font-size:clamp(30px,4vw,44px)}a{color:inherit}
 .band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
 .lead{font-size:18px;color:var(--soft);max-width:62ch}
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;cursor:pointer;font-size:16px;font-family:inherit;color:var(--red);background:none}
 .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
-.script{font-family:'Great Vibes',cursive;font-weight:400}
+.script{font-family:var(--fs);font-weight:var(--fsw,400)}
 .concept{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
 .nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .rail button:hover img{transform:scale(1.05)}.rail figcaption{font-weight:700;margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
 .step{background:var(--soft2);border-radius:16px;padding:22px}.step h3{font-size:19px}.step p{margin:0;color:var(--soft)}
-.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:Figtree,sans-serif}
+.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:var(--fb)}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
 .case{background:var(--soft2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
@@ -70,11 +70,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 form{display:grid;gap:14px;background:var(--soft2);border-radius:20px;padding:clamp(20px,3vw,32px)}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,select,textarea{font:16px Figtree,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+input,select,textarea{font:16px var(--fb);padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
 textarea{min-height:110px;resize:vertical}
 #done{display:none;background:#fff;border-radius:14px;padding:18px;border-left:5px solid #1a8a4a}
 @media(max-width:760px){.ord .wrap,.row{grid-template-columns:1fr}}
-.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red);line-height:1}
+.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:var(--fh);color:var(--red);line-height:1}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-top:12px}
 .faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::after{content:"+";color:var(--red);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}
@@ -104,7 +104,7 @@ footer .script{font-size:36px;color:var(--red)}
 <h1><span class="script">Nail One</span>Manicures, pedicures and gel on Third Avenue</h1><p>A Murray Hill nail salon under new management since January 2026, for gel and powder manicures, spa pedicures, Gel-X extensions, waxing and hand-painted art. Call or text to book.</p>
 <div class="ctas"><a class="btn solid" href="tel:+12125572687">Call to book</a><a class="btn" href="#gallery">See our work</a></div><span class="stars"><b>★★★★★</b>4.6 on Google · 98 reviews</span></div>
 <div class="fan" id="fan" role="button" tabindex="0" aria-label="Photo showcase. Press for the next photo."><span class="tag" id="tag"></span></div></div>
-<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdf9fa" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
+<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6f8fb" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
 <section class="band strip" aria-label="Quick info"><div class="wrap">
 <div class="chip"><b>Hours</b><span>Mon–Sat 10:30–8 · Sun 10:30–6:30</span></div>
 <div class="chip"><b>Find us</b><span><a href="https://www.google.com/maps/search/?api=1&query=Nail+One+590+3rd+Ave,+New+York,+NY+10016">590 3rd Ave, New York</a></span></div>

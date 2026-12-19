@@ -5,17 +5,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fdf7f1;--ink:#3a1a20;--soft:#6e5f61;--red:#6e1f2e;--soft2:#f8ece7;--acc:#c9a46b;--line:#e8dcd8;--card:#fff}
+:root{--bg:#f6fbf7;--ink:#14291a;--soft:#4b6c55;--red:#1f6b35;--soft2:#e3f7e9;--acc:#d2453f;--line:#d4e8da;--card:#fff;--fh:'Playfair Display',Georgia,serif;--fs:'Great Vibes',cursive;--fb:Figtree,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:var(--fh);color:var(--red)}
 h2{font-size:clamp(30px,4vw,44px)}a{color:inherit}
 .band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
 .lead{font-size:18px;color:var(--soft);max-width:62ch}
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;cursor:pointer;font-size:16px;font-family:inherit;color:var(--red);background:none}
 .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
-.script{font-family:'Great Vibes',cursive;font-weight:400}
+.script{font-family:var(--fs);font-weight:var(--fsw,400)}
 .concept{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
 .nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .rail button:hover img{transform:scale(1.05)}.rail figcaption{font-weight:700;margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
 .step{background:var(--soft2);border-radius:16px;padding:22px}.step h3{font-size:19px}.step p{margin:0;color:var(--soft)}
-.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:Figtree,sans-serif}
+.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:var(--fb)}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
 .case{background:var(--soft2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
@@ -70,11 +70,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 form{display:grid;gap:14px;background:var(--soft2);border-radius:20px;padding:clamp(20px,3vw,32px)}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,select,textarea{font:16px Figtree,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+input,select,textarea{font:16px var(--fb);padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
 textarea{min-height:110px;resize:vertical}
 #done{display:none;background:#fff;border-radius:14px;padding:18px;border-left:5px solid #1a8a4a}
 @media(max-width:760px){.ord .wrap,.row{grid-template-columns:1fr}}
-.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red);line-height:1}
+.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:var(--fh);color:var(--red);line-height:1}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-top:12px}
 .faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::after{content:"+";color:var(--red);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}
@@ -104,7 +104,7 @@ footer .script{font-size:36px;color:var(--red)}
 <h1><span class="script">Buono Bakery</span>Italian-American bakery on Hylan Boulevard</h1><p>Fresh Italian bread, a full pastry case and holiday cassata, baked on Hylan Boulevard. Also on Grubhub, Uber Eats and DoorDash.</p>
 <div class="ctas"><a class="btn solid" href="tel:+17184483229">Call to order</a><a class="btn" href="#gallery">See our work</a></div><span class="stars"><b>★★★★★</b>4.6 on Google · 327 reviews</span></div>
 <div class="fan" id="fan" role="button" tabindex="0" aria-label="Photo showcase. Press for the next photo."><span class="tag" id="tag"></span></div></div>
-<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdf7f1" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
+<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#f6fbf7" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
 <section class="band strip" aria-label="Quick info"><div class="wrap">
 
 <div class="chip"><b>Find us</b><span><a href="https://www.google.com/maps/search/?api=1&query=Buono+Bakery+1117+Hylan+Blvd,+Staten+Island,+NY+10305">1117 Hylan Blvd, Staten Island</a></span></div>
@@ -112,7 +112,7 @@ footer .script{font-size:36px;color:var(--red)}
 <section class="band" id="gallery"><div class="wrap"><div class="head"><div><h2>Custom cakes for every celebration</h2><p class="lead">Birthdays, showers, christenings and milestone parties. Tell them the theme and they make the cake. A few recent ones:</p></div>
 <div class="arrows"><button type="button" data-d="-1" aria-label="Previous">&#8592;</button><button type="button" data-d="1" aria-label="Next">&#8594;</button></div></div>
 <div class="rail" id="rail" tabindex="0" aria-label="Photo gallery"></div><div class="steps"><div class="step"><h3>Call or message</h3><p>Reach Buono Bakery by phone or Instagram with your date and idea.</p></div><div class="step"><h3>Plan the details</h3><p>Confirm the design, time and price with the shop.</p></div><div class="step"><h3>Pick it up</h3><p>Head to 1117 Hylan Blvd at your time.</p></div></div></div></section>
-<section class="band case" id="menu"><div class="wrap"><h2>In the bakery case</h2><p class="lead">Fresh every day, first come, first served. Popular items sell out, so come early.</p><div class="grid"><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="22" width="28" height="14" rx="3" fill="var(--acc)"/><rect x="11" y="13" width="22" height="10" rx="3" fill="var(--soft2)"/><path d="M8 26q4 4 7 0t7 0 7 0 7 0" stroke="#fff" stroke-width="2" fill="none"/><rect x="21" y="5" width="2.4" height="8" fill="var(--red)"/></svg><div><h3>Italian bread</h3><p>Plain and seeded Italian loaves.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15" fill="var(--acc)"/><circle cx="16" cy="17" r="2.4" fill="var(--red)"/><circle cx="27" cy="25" r="2.4" fill="var(--red)"/><circle cx="18" cy="29" r="2" fill="var(--red)"/></svg><div><h3>Pastry case</h3><p>Cannoli, cookies and Italian pastries, ready to go.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 26q0-12 15-12t15 12v8H7z" fill="var(--acc)"/><path d="M15 18l3 6M22 17v7M29 18l-3 6" stroke="var(--red)" stroke-width="2"/></svg><div><h3>Holiday cassata</h3><p>A Buono holiday favorite. Order ahead for the season.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M9 17h22v11a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9z" fill="var(--red)"/><path d="M31 20h3a4 4 0 0 1 0 8h-3" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M15 7q3 3 0 6M21 6q3 3 0 6M27 7q3 3 0 6" fill="none" stroke="var(--acc)" stroke-width="2"/></svg><div><h3>Delivery apps</h3><p>Order on Grubhub, Uber Eats or DoorDash.</p></div></div></div></div></section>
+<section class="band case" id="menu"><div class="wrap"><h2>In the bakery case</h2><p class="lead">Fresh every day, first come, first served. Popular items sell out, so come early.</p><div class="grid"><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="22" width="28" height="14" rx="3" fill="var(--acc)"/><rect x="11" y="13" width="22" height="10" rx="3" fill="var(--soft2)"/><path d="M8 26q4 4 7 0t7 0 7 0 7 0" stroke="#fff" stroke-width="2" fill="none"/><rect x="21" y="5" width="2.4" height="8" fill="var(--red)"/></svg><div><h3>Italian bread</h3><p>Plain and seeded Italian loaves, baked fresh every morning.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15" fill="var(--acc)"/><circle cx="16" cy="17" r="2.4" fill="var(--red)"/><circle cx="27" cy="25" r="2.4" fill="var(--red)"/><circle cx="18" cy="29" r="2" fill="var(--red)"/></svg><div><h3>Pastry case</h3><p>Cannoli, cookies and Italian pastries, ready to go.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M7 26q0-12 15-12t15 12v8H7z" fill="var(--acc)"/><path d="M15 18l3 6M22 17v7M29 18l-3 6" stroke="var(--red)" stroke-width="2"/></svg><div><h3>Holiday cassata</h3><p>A Buono holiday favorite. Order ahead for the season.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M9 17h22v11a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9z" fill="var(--red)"/><path d="M31 20h3a4 4 0 0 1 0 8h-3" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M15 7q3 3 0 6M21 6q3 3 0 6M27 7q3 3 0 6" fill="none" stroke="var(--acc)" stroke-width="2"/></svg><div><h3>Delivery apps</h3><p>Order on Grubhub, Uber Eats or DoorDash.</p></div></div></div></div></section>
 <section class="band hol"><div class="wrap"><div><h2>Holiday orders</h2><p class="lead">Thanksgiving, Christmas, New Year&#x27;s and Easter fill up fast. Order by phone well before the holiday and pick a pickup time.</p><a class="btn" href="https://www.instagram.com/buonobakery/">See updates on Instagram</a></div><ol><li><b>1. Call early</b>Holiday slots go quickly. Call as soon as you know what you need.</li><li><b>2. Choose a pickup time</b>Pick the day and time that suits you.</li><li><b>3. Skip the line</b>Your order is boxed and waiting when you arrive.</li></ol></div></section>
 <section class="band"><div class="wrap two"><div class="panel"><img src="img/2.jpg" loading="lazy" alt="From @buonobakery"><h2>Party and event desserts</h2><p class="lead">Planning a shower, communion, birthday or office party? Ask about cakes and dessert trays for your event.</p><ul><li>Tiered and themed cakes</li><li>Cookie and pastry trays</li><li>Sized to your guest count</li></ul><a class="btn" href="#order">Request event desserts</a></div><div class="panel"><img src="img/1.jpg" loading="lazy" alt="From @buonobakery"><h2>Same-week orders</h2><p class="lead">Need something soon? Call and ask what can be ready in time.</p><ul><li>Call to check availability</li><li>Ask about writing and decorations</li><li>Pickup at the shop</li></ul><a class="btn" href="#order">Ask about a quick order</a></div></div></section>
 <section class="band ord" id="order"><div class="wrap"><div>

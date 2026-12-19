@@ -3,19 +3,19 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Crystal Nails &amp; Lounge · concept preview</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fdf9fa;--ink:#2a1520;--soft:#6e5f61;--red:#7a2e57;--soft2:#f9eef3;--acc:#d9a3b8;--line:#e8dcd8;--card:#fff}
+:root{--bg:#fafaf9;--ink:#121212;--soft:#5c5a58;--red:#1f1a1c;--soft2:#f1f0ef;--acc:#d4b062;--line:#e4e2e0;--card:#fff;--fh:'Marcellus',Georgia,serif;--fs:'Parisienne',cursive;--fb:'Mulish',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:var(--fh);color:var(--red)}
 h2{font-size:clamp(30px,4vw,44px)}a{color:inherit}
 .band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
 .lead{font-size:18px;color:var(--soft);max-width:62ch}
 .btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;cursor:pointer;font-size:16px;font-family:inherit;color:var(--red);background:none}
 .btn.solid{background:var(--red);border-color:var(--red);color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
-.script{font-family:'Great Vibes',cursive;font-weight:400}
+.script{font-family:var(--fs);font-weight:var(--fsw,400)}
 .concept{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
 .nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
@@ -50,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .rail button:hover img{transform:scale(1.05)}.rail figcaption{font-weight:700;margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
 .step{background:var(--soft2);border-radius:16px;padding:22px}.step h3{font-size:19px}.step p{margin:0;color:var(--soft)}
-.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:Figtree,sans-serif}
+.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:var(--fb)}
 @media(max-width:760px){.steps{grid-template-columns:1fr}}
 .case{background:var(--soft2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
@@ -70,11 +70,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 form{display:grid;gap:14px;background:var(--soft2);border-radius:20px;padding:clamp(20px,3vw,32px)}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,select,textarea{font:16px Figtree,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+input,select,textarea{font:16px var(--fb);padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
 textarea{min-height:110px;resize:vertical}
 #done{display:none;background:#fff;border-radius:14px;padding:18px;border-left:5px solid #1a8a4a}
 @media(max-width:760px){.ord .wrap,.row{grid-template-columns:1fr}}
-.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red);line-height:1}
+.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:var(--fh);color:var(--red);line-height:1}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-top:12px}
 .faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
 .faq summary::after{content:"+";color:var(--red);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}
@@ -104,9 +104,9 @@ footer .script{font-size:36px;color:var(--red)}
 <h1><span class="script">Crystal Nails &amp; Lounge</span>Nail art on White Plains Road</h1><p>Hand-painted designs, holiday sets and everyday manicures in Parkchester. Walk-ins all welcome.</p>
 <div class="ctas"><a class="btn solid" href="tel:+17188638568">Call to book</a><a class="btn" href="#gallery">See our work</a></div><span class="stars"><b>★★★★★</b>4.7 on Google · 733 reviews</span></div>
 <div class="fan" id="fan" role="button" tabindex="0" aria-label="Photo showcase. Press for the next photo."><span class="tag" id="tag"></span></div></div>
-<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdf9fa" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
+<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#fafaf9" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
 <section class="band strip" aria-label="Quick info"><div class="wrap">
-<div class="chip"><b>Hours</b><span>Mon–Sat 9am – 7:30pm · Sun 11am – 6pm</span></div>
+
 <div class="chip"><b>Find us</b><span><a href="https://www.google.com/maps/search/?api=1&query=Crystal+Nails+%26+Lounge+1356+White+Plains+Rd,+Bronx,+NY+10462">1356 White Plains Rd, Bronx</a></span></div>
 <div class="chip"><b>Appointments by phone</b><span><a href="tel:+17188638568">(718) 863-8568</a></span></div></div></section>
 <section class="band" id="gallery"><div class="wrap"><div class="head"><div><h2>Recent sets from the salon</h2><p class="lead">Gel, acrylic, French and full nail art. A few recent sets:</p></div>
@@ -128,9 +128,9 @@ footer .script{font-size:36px;color:var(--red)}
 <p class="lead">733 Google reviews and counting. Enjoyed your visit? A quick review helps neighbors find the shop.</p></div>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Crystal+Nails+%26+Lounge+1356+White+Plains+Rd,+Bronx,+NY+10462">Read the reviews</a><a class="btn" href="https://www.instagram.com/crystalnails1356/">Follow @crystalnails1356</a></div></div></div></section>
 <section class="band faq" id="faq"><div class="wrap" style="max-width:860px"><h2>Questions</h2><details><summary>Do you take walk-ins?</summary><p>Call ahead to check if a seat is free, or book a time.</p></details><details><summary>Can I bring a photo of the design I want?</summary><p>Yes, bring it or send it by text or Instagram.</p></details><details><summary>How long does a full set take?</summary><p>It depends on the length and design. Ask when you book.</p></details><details><summary>Can I book a group?</summary><p>Call ahead with the date and number of people to ask.</p></details></div></section>
-<section class="band visit" id="visit"><div class="wrap"><div><h2>Visit Crystal Nails &amp; Lounge</h2><p class="addr">1356 White Plains Rd, Bronx, NY 10462</p><ul class="facts"><li>Walk-ins welcome</li></ul>
+<section class="band visit" id="visit"><div class="wrap"><div><h2>Visit Crystal Nails &amp; Lounge</h2><p class="addr">1356 White Plains Rd, Bronx, NY 10462</p><ul class="facts"><li>Mon to Sat 9am to 7:30pm · Sun 11am to 6pm</li><li>Walk-ins welcome</li></ul>
 <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Crystal+Nails+%26+Lounge+1356+White+Plains+Rd,+Bronx,+NY+10462">Get directions</a><a class="btn" href="tel:+17188638568">Call (718) 863-8568</a><a class="btn" href="https://www.instagram.com/crystalnails1356/">Instagram</a></div></div>
-<div><h3 style="font-size:22px">Hours</h3><table><tr><td>Mon–Sat</td><td>9am – 7:30pm</td></tr><tr><td>Sun</td><td>11am – 6pm</td></tr></table></div></div></section>
+<div></div></div></section>
 <footer><div class="wrap"><span class="script">Crystal Nails &amp; Lounge</span><span>1356 White Plains Rd, Bronx, NY 10462 · <a href="tel:+17188638568">(718) 863-8568</a> · <a href="https://www.instagram.com/crystalnails1356/">@crystalnails1356</a></span>
 <span style="opacity:.8;font-size:14px">Concept preview by Sean · (347) 899-5961</span></div></footer>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" id="lbX" type="button" aria-label="Close">&#10005;</button><button class="pv" id="lbP" type="button" aria-label="Previous">&#8592;</button><button class="nx" id="lbN" type="button" aria-label="Next">&#8594;</button><div class="stage" id="lbS"><img id="lbI" alt=""></div><div class="bar" id="lbT"></div></div>
