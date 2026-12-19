@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sol Y Sazón · concept preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdfaf6;--ink:#2a120c;--soft:#6e5f61;--red:#8a2b1c;--soft2:#f9eee8;--acc:#2f6b3f;--line:#e8dcd8;--card:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0 0 .4em;font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red)}
+h2{font-size:clamp(30px,4vw,44px)}a{color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;cursor:pointer;font-size:16px;font-family:inherit;color:var(--red);background:none}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.concept{background:#111;color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+.nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font-size:34px;color:var(--red);text-decoration:none;line-height:1;margin-right:auto}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;font-weight:600;font-size:15px}.links a{text-decoration:none;padding:6px 0}
+.nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:860px){.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}}
+@media(max-width:600px){.nav .wrap{gap:8px 12px}.logo{font-size:26px}.nav .btn{min-height:38px;padding:0 14px;font-size:14px}.nav .btn .full{display:none}}
+.hero{background:var(--soft2);position:relative;padding-bottom:clamp(70px,8vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,56px)}.hero h1 .script{display:block;font-size:1.3em;margin-bottom:.1em}
+.hero p{font-size:18px;max-width:46ch;color:var(--soft)}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 20px}
+.stars{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.7);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}.stars b{color:#c8961e;letter-spacing:1px}
+.fan{position:relative;height:clamp(340px,40vw,480px);cursor:pointer;outline:none}
+.fan img{position:absolute;width:52%;aspect-ratio:3/4;object-fit:cover;border:8px solid #fff;border-radius:6px;box-shadow:0 18px 40px rgba(40,25,20,.3);transition:left .75s cubic-bezier(.2,.8,.2,1),top .75s cubic-bezier(.2,.8,.2,1),width .75s cubic-bezier(.2,.8,.2,1),transform .75s cubic-bezier(.2,.8,.2,1),opacity .6s;user-select:none}
+.fan .s0{left:2%;top:10%;transform:rotate(-7deg);z-index:1}.fan .s1{left:46%;top:6%;transform:rotate(6deg);z-index:1}.fan .s2{left:22%;top:0;width:56%;z-index:3}
+.fan .out{left:22%;top:6%;width:56%;transform:translate(-30%,18%) rotate(-16deg) scale(.86);opacity:0;z-index:4}.fan .in{left:50%;top:10%;transform:rotate(14deg) scale(.7);opacity:0;z-index:0}
+.fan .tag{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);z-index:5;background:#fff;color:var(--red);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);white-space:nowrap}
+.fan .tag i{font-style:normal;color:#777;font-weight:500}
+.scallop{position:absolute;left:0;right:0;bottom:-1px;height:36px;width:100%}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.fan{height:330px;max-width:440px;width:100%;margin:0 auto}}
+.strip{padding-top:8px;padding-bottom:8px}.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.chip{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:var(--card)}.chip b{display:block;font-size:13px;color:var(--soft);font-weight:600}.chip span{font-size:17px;font-weight:700}.chip a{text-decoration:none}
+.open{color:#3f7a3a}.closed{color:#b03a48}
+@media(max-width:700px){.strip .wrap{grid-template-columns:1fr}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.arrows{display:flex;gap:10px}.arrows button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.rail figure{flex:0 0 clamp(220px,26vw,280px);margin:0;scroll-snap-align:start}
+.rail button{all:unset;display:block;width:100%;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.rail img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:var(--soft2);transition:transform .5s}
+.rail button:hover img{transform:scale(1.05)}.rail figcaption{font-weight:700;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;counter-reset:s}
+.step{background:var(--soft2);border-radius:16px;padding:22px}.step h3{font-size:19px}.step p{margin:0;color:var(--soft)}
+.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;margin-right:10px;font-family:Figtree,sans-serif}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.case{background:var(--soft2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
+.item{background:var(--card);border-radius:16px;padding:22px;display:flex;gap:16px;align-items:flex-start}.item svg{flex:none;width:44px;height:44px}
+.item h3{font-size:18px;margin-bottom:.2em}.item p{margin:0;color:var(--soft);font-size:15px}
+.hol{background:var(--red);color:#fff}.hol h2{color:#fff}.hol .lead{color:#fff;opacity:.92}
+.hol .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hol ol{margin:0;padding:0;list-style:none;display:grid;gap:12px}.hol li{background:rgba(255,255,255,.14);border-radius:14px;padding:16px 18px}.hol li b{display:block;font-size:17px}
+.hol .btn{color:#fff;margin-top:18px}
+@media(max-width:760px){.hol .wrap{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.panel{border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,34px);background:var(--card);display:flex;flex-direction:column}
+.panel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:20px}
+.panel ul{padding-left:1.1em;color:var(--soft);margin:0 0 18px}.panel .btn{align-self:flex-start;margin-top:auto}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.ord .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+form{display:grid;gap:14px;background:var(--soft2);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:16px Figtree,system-ui,sans-serif;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+#done{display:none;background:#fff;border-radius:14px;padding:18px;border-left:5px solid #1a8a4a}
+@media(max-width:760px){.ord .wrap,.row{grid-template-columns:1fr}}
+.rev{background:var(--soft2)}.big{font-size:clamp(44px,6vw,64px);font-weight:700;font-family:'Playfair Display',Georgia,serif;color:var(--red);line-height:1}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 20px;margin-top:12px}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--red);font-size:24px;line-height:1}.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--soft)}
+.visit{background:var(--ink);color:#f6ece8}.visit h2,.visit h3{color:#f6ece8}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.visit table{width:100%;border-collapse:collapse;font-size:17px}.visit td{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.15)}.visit td+td{text-align:right}
+.facts{display:grid;gap:10px;margin:18px 0 24px;padding:0;list-style:none}.facts li{padding-left:28px;position:relative}
+.facts li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.visit .btn{color:#fff}.visit .btn.solid{background:var(--acc);border-color:var(--acc);color:#111}
+.visit .addr{font-size:22px;font-weight:700;line-height:1.35}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+footer{background:var(--soft2);padding:34px max(5vw,16px)}footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+footer .script{font-size:36px;color:var(--red)}
+.lb{position:fixed;inset:0;z-index:100;display:none;background:rgba(12,8,9,.94);color:#fff}.lb.open{display:block}
+.lb .stage{position:absolute;inset:0 0 80px;display:flex;align-items:center;justify-content:center}
+.lb img{max-width:min(94vw,900px);max-height:calc(100% - 24px);border-radius:10px}
+.lb .bar{position:absolute;left:0;right:0;bottom:0;height:80px;display:flex;align-items:center;justify-content:center;font-weight:700;padding:0 70px;text-align:center}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:24px;cursor:pointer;z-index:2}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:calc(50% - 66px)}.lb .nx{right:16px;top:calc(50% - 66px)}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:14px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="concept">Concept preview made by Sean for Sol Y Sazón. Not the official website.</div>
+<header class="nav"><div class="wrap"><a class="logo script" href="#top">Sol Y Sazón</a><nav class="links" aria-label="Sections"><a href="#gallery">Gallery</a><a href="#menu">Menu</a><a href="#order">Order</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></nav><a class="btn solid" href="tel:+17186180955">Call<span class="full">&nbsp;(718) 618-0955</span></a></div></header>
+<section class="band hero" id="top"><div class="wrap"><div>
+<h1><span class="script">Sol Y Sazón</span>Where the sun meets sazón, on East 138th Street</h1><p>Sol Y Sazón is a Mott Haven restaurant cooking Dominican favorites, Mexican classics and sushi. Come in for breakfast to go, Friday pozole, Sunday brunch or live music nights, or rent the dining room for your private event.</p>
+<div class="ctas"><a class="btn solid" href="tel:+17186180955">Call to order</a><a class="btn" href="#gallery">See the food</a></div><span class="stars"><b>★★★★★</b>4.7 on Google · 30 reviews</span></div>
+<div class="fan" id="fan" role="button" tabindex="0" aria-label="Photo showcase. Press for the next photo."><span class="tag" id="tag"></span></div></div>
+<svg class="scallop" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path fill="#fdfaf6" d="M0 36V18Q25 0 50 18T100 18T150 18T200 18T250 18T300 18T350 18T400 18T450 18T500 18T550 18T600 18T650 18T700 18T750 18T800 18T850 18T900 18T950 18T1000 18T1050 18T1100 18T1150 18T1200 18V36Z"/></svg></section>
+<section class="band strip" aria-label="Quick info"><div class="wrap">
+
+<div class="chip"><b>Find us</b><span><a href="https://www.google.com/maps/search/?api=1&query=Sol+Y+Sazón+440+E+138th+St,+Bronx,+NY+10454">440 E 138th St, Bronx</a></span></div>
+<div class="chip"><b>Orders by phone</b><span><a href="tel:+17186180955">(718) 618-0955</a></span></div></div></section>
+<section class="band" id="gallery"><div class="wrap"><div class="head"><div><h2>Fresh from the kitchen</h2><p class="lead">Plates, specials and favorites. A few recent dishes:</p></div>
+<div class="arrows"><button type="button" data-d="-1" aria-label="Previous">&#8592;</button><button type="button" data-d="1" aria-label="Next">&#8594;</button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="Photo gallery"></div><div class="steps"><div class="step"><h3>Call it in</h3><p>Tell them what you want and when you will come by.</p></div><div class="step"><h3>Ask about specials</h3><p>Ask what is good today.</p></div><div class="step"><h3>Pick it up</h3><p>Your food is ready when you get there.</p></div></div></div></section>
+<section class="band case" id="menu"><div class="wrap"><h2>On the menu</h2><p class="lead">Call ahead to order for pickup, or ask about today&#x27;s specials.</p><div class="grid"><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M9 17h22v11a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9z" fill="var(--red)"/><path d="M31 20h3a4 4 0 0 1 0 8h-3" fill="none" stroke="var(--red)" stroke-width="3"/><path d="M15 7q3 3 0 6M21 6q3 3 0 6M27 7q3 3 0 6" fill="none" stroke="var(--acc)" stroke-width="2"/></svg><div><h3>Dominican breakfast</h3><p>Breakfast to go, every day.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 30h32l-3 6H9z" fill="var(--red)"/><path d="M10 30q0-14 12-14t12 14z" fill="var(--acc)"/><circle cx="22" cy="14" r="2.5" fill="var(--red)"/></svg><div><h3>Tacos</h3><p>With guacamole, radish and lime.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="var(--acc)"/></svg><div><h3>Sushi rolls</h3><p>Made in house.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M6 30h32l-3 6H9z" fill="var(--red)"/><path d="M10 30q0-14 12-14t12 14z" fill="var(--acc)"/><circle cx="22" cy="14" r="2.5" fill="var(--red)"/></svg><div><h3>Fried calamari</h3><p>Crispy, with dipping sauce.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="var(--acc)"/></svg><div><h3>Empanadas</h3><p>Cheese, beef and chicken.</p></div></div><div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="7" y="10" width="30" height="26" rx="4" fill="var(--soft2)"/><rect x="7" y="10" width="30" height="8" rx="4" fill="var(--red)"/><circle cx="16" cy="26" r="2.5" fill="var(--red)"/><circle cx="28" cy="26" r="2.5" fill="var(--acc)"/></svg><div><h3>Sunday brunch</h3><p>Dominican favorites, Mexican classics, mimosas and sangria.</p></div></div></div></div></section>
+<section class="band hol"><div class="wrap"><div><h2>Order ahead</h2><p class="lead">Call your order in and pick it up hot, or ask about trays for your next event.</p><a class="btn" href="https://www.instagram.com/solysazonnyc/">See updates on Instagram</a></div><ol><li><b>1. Call it in</b>Tell them what you want.</li><li><b>2. Pick it up</b>Ready when you arrive.</li><li><b>3. Come back</b>Try the specials next time.</li></ol></div></section>
+<section class="band"><div class="wrap two"><div class="panel"><img src="img/6.jpg" loading="lazy" alt="Our front door on East 138th"><h2>Party trays and catering</h2><p class="lead">Birthdays, office lunches and family get-togethers. Call with the date and head count.</p><ul><li>Call ahead with the date</li><li>Say how many people</li><li>Choose your dishes</li></ul><a class="btn" href="#order">Ask about a tray</a></div><div class="panel"><img src="img/5.jpg" loading="lazy" alt="Bronx mornings: breakfast to go"><h2>Pickup and delivery</h2><p class="lead">Skip the wait: call your order in ahead of time.</p><ul><li>Call to order</li><li>Ask how long it will take</li><li>Pick it up fresh</li></ul><a class="btn" href="#order">Call to order</a></div></div></section>
+<section class="band ord" id="order"><div class="wrap"><div>
+<h2>Send a request</h2>
+<p class="lead">Tell Sol Y Sazón what you need and when. Pressing Send opens a text message to the shop with your details filled in, and they reply to confirm the price and pickup time. Nothing is charged online.</p>
+<p class="lead">Prefer to talk? Call <a href="tel:+17186180955"><b>(718) 618-0955</b></a> or message <a href="https://ig.me/m/solysazonnyc"><b>@solysazonnyc</b></a>.</p></div>
+<form id="f" novalidate><div class="row"><label>Your name<input id="n" autocomplete="name" required></label><label>Your phone<input id="p" type="tel" autocomplete="tel" required></label></div>
+<div class="row"><label>What do you need?<select id="k"><option>Pickup order</option><option>Party tray</option><option>Catering</option><option>Something else</option></select></label><label>Date<input id="d" type="date" required></label></div>
+<label>Details<textarea id="m" placeholder="Size, style, number of people, any photo you are going for…"></textarea></label>
+<button class="btn solid" id="send" type="submit" style="justify-self:start">Send request</button>
+<p id="err" role="alert" style="margin:0;color:#b03a48;font-weight:600"></p><div id="done" role="status"></div></form></div></section>
+<section class="band rev"><div class="wrap"><div class="head"><div><span class="big">4.7</span><h2 style="margin-top:.2em">Loved by the neighborhood</h2>
+<p class="lead">30 Google reviews and counting. Enjoyed your visit? A quick review helps neighbors find the shop.</p></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Sol+Y+Sazón+440+E+138th+St,+Bronx,+NY+10454">Read the reviews</a><a class="btn" href="https://www.instagram.com/solysazonnyc/">Follow @solysazonnyc</a></div></div></div></section>
+<section class="band faq" id="faq"><div class="wrap" style="max-width:860px"><h2>Questions</h2><details><summary>Can I host an event there?</summary><p>Yes. The dining room can be rented for private events and meetings. Call (718) 618-0955.</p></details><details><summary>Do you serve brunch?</summary><p>Yes, every Sunday.</p></details><details><summary>Where are you?</summary><p>440 E 138th St, Bronx, NY 10454.</p></details><details><summary>How do I order?</summary><p>Call (718) 618-0955 or send a DM on Instagram.</p></details></div></section>
+<section class="band visit" id="visit"><div class="wrap"><div><h2>Visit Sol Y Sazón</h2><p class="addr">440 E 138th St, Bronx, NY 10454</p><ul class="facts"><li>Dominican, Mexican and sushi</li><li>Sunday brunch every week</li><li>Private events and meetings</li></ul>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Sol+Y+Sazón+440+E+138th+St,+Bronx,+NY+10454">Get directions</a><a class="btn" href="tel:+17186180955">Call (718) 618-0955</a><a class="btn" href="https://www.instagram.com/solysazonnyc/">Instagram</a></div></div>
+<div></div></div></section>
+<footer><div class="wrap"><span class="script">Sol Y Sazón</span><span>440 E 138th St, Bronx, NY 10454 · <a href="tel:+17186180955">(718) 618-0955</a> · <a href="https://www.instagram.com/solysazonnyc/">@solysazonnyc</a></span>
+<span style="opacity:.8;font-size:14px">Concept preview by Sean · (347) 899-5961</span></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button class="x" id="lbX" type="button" aria-label="Close">&#10005;</button><button class="pv" id="lbP" type="button" aria-label="Previous">&#8592;</button><button class="nx" id="lbN" type="button" aria-label="Next">&#8594;</button><div class="stage" id="lbS"><img id="lbI" alt=""></div><div class="bar" id="lbT"></div></div>
+<script>
+{const D={"imgs": ["img/0.jpg", "img/1.jpg", "img/2.jpg", "img/3.jpg", "img/4.jpg", "img/5.jpg", "img/6.jpg"], "caps": ["Tacos with guacamole", "Roast chicken, rice and plantains", "Sushi rolls", "Crispy calamari", "Whole red snapper", "Bronx mornings: breakfast to go", "Our front door on East 138th"], "tel": "7186180955", "name": "Sol Y Saz\u00f3n"};const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const N=D.imgs.length;
+const rail=document.getElementById('rail');rail.innerHTML=D.imgs.map((s,i)=>`<figure><button type="button" data-i="${i}" aria-label="Enlarge: ${D.caps[i]}"><img src="${s}" alt="${D.caps[i]}" loading="lazy"></button><figcaption>${D.caps[i]}</figcaption></figure>`).join('');
+document.querySelectorAll('.arrows button').forEach(b=>b.onclick=()=>{const f=rail.querySelector('figure');rail.scrollBy({left:+b.dataset.d*(f.offsetWidth+18),behavior:reduce?'auto':'smooth'})});
+const fan=document.getElementById('fan'),tag=document.getElementById('tag');
+const mk=(i,cls)=>{const im=new Image();im.src=D.imgs[i%N];im.alt=D.caps[i%N];im.className=cls;im.draggable=false;im.dataset.i=i%N;fan.insertBefore(im,tag);return im};
+let L=mk(1,'s0'),R=mk(2,'s1'),F=mk(0,'s2'),nx=3,busy=false,timer=null;
+const setTag=()=>{tag.innerHTML=`${D.caps[+F.dataset.i]} <i>· tap for more</i>`};setTag();
+function adv(){if(busy)return;busy=true;const o=F;o.className='out';F=L;F.className='s2';L=R;L.className='s0';const n=mk(nx,'in');void n.offsetWidth;n.className='s1';R=n;nx=(nx+1)%N;setTag();setTimeout(()=>{o.remove();busy=false},reduce?50:780)}
+const auto=()=>{clearInterval(timer);if(!reduce)timer=setInterval(()=>{if(!document.hidden)adv()},4500)};
+fan.onclick=()=>{adv();auto()};fan.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();adv();auto()}};auto();
+const lb=document.getElementById('lb'),li=document.getElementById('lbI');let cur=0,last=null;
+const show=i=>{cur=(i+N)%N;li.src=D.imgs[cur];li.alt=D.caps[cur];document.getElementById('lbT').textContent=D.caps[cur]+'  ·  '+(cur+1)+' / '+N};
+const open=i=>{last=document.activeElement;lb.classList.add('open');document.body.style.overflow='hidden';show(i);document.getElementById('lbX').focus()};
+const close=()=>{lb.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
+rail.onclick=e=>{const b=e.target.closest('button[data-i]');if(b)open(+b.dataset.i)};
+document.getElementById('lbX').onclick=close;document.getElementById('lbP').onclick=()=>show(cur-1);document.getElementById('lbN').onclick=()=>show(cur+1);
+document.getElementById('lbS').onclick=e=>{if(e.target!==li)close()};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+let sx=null;lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+const d=document.getElementById('d'),now=new Date(),pad=x=>String(x).padStart(2,'0');d.min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const v=id=>document.getElementById(id).value.trim();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const err=document.getElementById('err'),done=document.getElementById('done');
+if(!v('n')||v('p').replace(/\D/g,'').length<10){err.textContent='Please add your name and a 10-digit phone number.';return}
+if(!d.value){err.textContent='Please pick a date.';return}err.textContent='';
+const when=new Date(d.value+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+const body=`Hi ${D.name}, this is ${v('n')} (${v('p')}). I'd like: ${v('k')} for ${when}. ${v('m')}`;
+if(D.tel){location.href='sms:+1'+D.tel+'?&body='+encodeURIComponent(body)}
+done.textContent=D.tel?'Your message app should open with the request filled in. Press send and the shop will reply to confirm.':'Copy your request and send it to the shop on Instagram.';done.style.display='block'});
+}
+</script></body></html>
